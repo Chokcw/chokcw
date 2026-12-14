@@ -1,4 +1,4 @@
-### Hi, I'm Chin
+### Hi, I'm Chin Wee
  
 Senior Data Analyst in Singapore with 10 years in analytics. At foodpanda I build campaign measurement, retention diagnostics and data pipelines used across 16 markets. Outside work, I build AI and data projects and document how I tested them.
  
